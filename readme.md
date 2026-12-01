@@ -3,10 +3,13 @@
 My solution for the [Advent of code](https://adventofcode.com/).
 
 
-## Running tests
+## Running tests and getting the answers
 
-To run tests for the spcific year use console command `go test ./<year>` eg.: `go test ./2023`
+Run `go run .` from the root of the repository.
 
-## To get the answers
+- `enter` opens a year, then runs the selected puzzle
+- `t` runs the tests of the selected year or puzzle
+- `esc` cancels a running puzzle, or goes back to the years
+- `ctrl+u` / `ctrl+d` scroll the result
 
-Invoke a function wrpping entire year in the main function and run `go run .`
+When starting a new year, list its puzzles in `<year>/puzzles.go` and add the year to `years.go`.
